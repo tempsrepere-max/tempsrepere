@@ -24,7 +24,7 @@ a{color:var(--accent)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.02em}
 .brand img{width:40px;height:40px;border-radius:11px}
 .brand em{font-style:normal;color:var(--accent)}
-nav{display:flex;gap:22px;font-weight:600;font-size:15.5px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15.5px}
 nav a{color:var(--fg);text-decoration:none}
 nav a:hover{color:var(--accent)}
 .hero{background:var(--hero-bg);color:var(--hero-fg);padding:56px 0 0;overflow:hidden}
@@ -82,9 +82,9 @@ footer p{margin:10px 0 0;max-width:46em}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="wrap top"><a class="brand" href="index.html"><img src="icone.png" alt="" width="40" height="40"><span>Temps<em>Repère</em></span></a>
-<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div><div class="wrap"><main class="doc">
+<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#calculateurs">Calculateurs</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div><div class="wrap"><main class="doc">
 <h1>Politique de confidentialité</h1>
-<p class="meta">Application TempsRepère (<code>fr.tempsrepere.app</code>) · mise à jour le 6 novembre 2026</p>
+<p class="meta">Application TempsRepère (<code>fr.tempsrepere.app</code>) · mise à jour le 1er décembre 2026</p>
 <p>En deux phrases : sans compte, TempsRepère ne collecte aucune donnée vous concernant et tout reste sur votre téléphone. Si vous choisissez de créer un compte (facultatif), une copie de vos données est enregistrée en ligne pour les sauvegarder et les retrouver sur un autre téléphone.</p>
 
 <h2>Qui édite l'application</h2>
@@ -94,12 +94,19 @@ footer p{margin:10px 0 0;max-width:46em}
 <p>Selon ce que vous choisissez de renseigner : vos horaires de travail, vos pauses, vos repas (et leur lieu, facultatif), vos notes, vos jours de congé et de repos, ainsi que les réglages de votre profil (nom affiché, durée de contrat, seuils).</p>
 
 <h2>Où sont ces données</h2>
-<p>Par défaut, elles sont enregistrées uniquement dans la mémoire de l'application, sur votre téléphone. L'application fonctionne sans compte et sans connexion Internet. Rien n'est envoyé à un serveur tant que vous ne créez pas de compte.</p>
+<p>Par défaut, elles sont enregistrées uniquement dans la mémoire de l'application, sur votre téléphone. L'application fonctionne sans compte et sans connexion Internet. Vos saisies ne sont pas envoyées en ligne tant que vous n'activez pas un compte.</p>
 
 <h2>Compte facultatif et sauvegarde en ligne</h2>
-<p>Vous pouvez, si vous le souhaitez, créer un compte (adresse e-mail et mot de passe) depuis les réglages de l'application. Ce compte sert uniquement à sauvegarder vos données et à les retrouver si vous changez de téléphone.</p>
-<ul><li><b>Données envoyées :</b> votre adresse e-mail, un identifiant de compte, et une copie des données que vous avez saisies (horaires, pauses, repas et leur lieu, notes, congés, réglages du profil) avec la date de dernière modification.</li><li><b>Finalité :</b> sauvegarde et synchronisation entre vos téléphones, rien d'autre. Ces données ne servent ni à la publicité, ni à du profilage, et ne sont ni vendues ni cédées.</li><li><b>Hébergement :</b> ces données sont stockées chez Google (services Firebase Authentication et Cloud Firestore), sur des serveurs situés en Europe. Google agit comme sous-traitant technique, selon ses propres conditions et sa politique de confidentialité.</li><li><b>Sécurité :</b> les échanges sont chiffrés et chaque compte n'a accès qu'à ses propres données. Une copie de la version précédente est conservée temporairement pour éviter toute perte, puis supprimée.</li><li><b>Durée de conservation :</b> tant que votre compte existe. Elles sont supprimées quand vous supprimez votre compte.</li></ul>
+<p>Vous pouvez, si vous le souhaitez, créer un compte (adresse e-mail et mot de passe) depuis les réglages de l'application. Il est réservé aux personnes de 18 ans et plus. Ce compte sert à sauvegarder vos données, à les retrouver si vous changez de téléphone et, si vous le souhaitez, à partager votre calendrier. Votre date de naissance sert uniquement à vérifier votre âge, sur votre téléphone : elle n'est ni enregistrée ni envoyée. Seuls sont gardés un indicateur « majorité confirmée » et la date de cette confirmation.</p>
+<ul><li><b>Données envoyées :</b> votre adresse e-mail, un identifiant de compte, et une copie des données que vous avez saisies (horaires, pauses, repas et leur lieu, notes, congés, réglages du profil) avec la date de dernière modification.</li><li><b>Finalité :</b> sauvegarde, synchronisation entre vos téléphones et, si vous l'activez, partage de calendrier. Ces données ne servent ni à la publicité, ni à du profilage, et ne sont ni vendues ni cédées.</li><li><b>Hébergement :</b> ces données sont stockées chez Google (services Firebase Authentication et Cloud Firestore), sur des serveurs situés en Europe. Google agit comme sous-traitant technique, selon ses propres conditions et sa politique de confidentialité.</li><li><b>Sécurité :</b> les échanges sont chiffrés et chaque compte n'a accès qu'à ses propres données, sauf les calendriers que d'autres personnes lui ont partagés. Un contrôle de Google (Firebase App Check et Play Integrity) peut vérifier que les demandes viennent bien de l'application. Une copie de la version précédente est conservée temporairement pour éviter toute perte, puis supprimée.</li><li><b>Durée de conservation :</b> tant que votre compte existe. Elles sont supprimées quand vous supprimez votre compte.</li></ul>
 <p>Le compte est facultatif : vous pouvez continuer à utiliser l'application sans, et vos données locales ne sont jamais supprimées lors de la création d'un compte.</p>
+
+<h2>Partage de calendrier (facultatif)</h2>
+<p>Si vous invitez quelqu'un, une copie épurée de votre calendrier est publiée en ligne, lisible uniquement par les personnes que vous avez invitées. Selon le niveau choisi, elle contient la présence (travail, repos, type d'absence, demi-journées) ou aussi vos créneaux de travail, avec le nom d'affichage que vous choisissez. Les absences sensibles (maladie, grève, présence parentale, types personnalisés) y apparaissent comme « Autre absence », sauf si vous choisissez de les montrer. Vos notes, vos repas, votre profil et votre adresse e-mail ne sont jamais partagés.</p>
+<p>Si vous autorisez une personne à modifier, elle peut seulement proposer des changements : rien ne change sans votre validation, et les propositions sont supprimées une fois traitées. Vous pouvez retirer un accès ou suspendre le partage à tout moment. Le partage demande un compte dont l'adresse e-mail est vérifiée et la majorité confirmée. Après la suppression de votre compte, le nom d'affichage choisi peut rester dans la liste des personnes qui vous suivaient, sans accès au contenu.</p>
+
+<h2>Ce site</h2>
+<p>Les calculateurs de ce site fonctionnent dans votre navigateur : vos saisies ne sont ni envoyées ni enregistrées. Le site n'utilise ni cookie ni outil de suivi. L'accueil, cette page et la page de suppression de compte chargent leurs polices depuis Google Fonts, et le site est hébergé par GitHub : ces services reçoivent des données techniques comme votre adresse IP pour afficher les pages.</p>
 
 <h2>Ce que l'application ne fait pas</h2>
 <ul><li>Aucune publicité, aucun traceur publicitaire.</li><li>Aucune vente ni cession de vos données.</li><li>Aucun outil de mesure d'audience intégré à l'application.</li><li>Aucune demande d'accès à vos contacts, votre position, votre appareil photo ou votre micro.</li></ul>
@@ -108,17 +115,17 @@ footer p{margin:10px 0 0;max-width:46em}
 <p>Vous pouvez créer une sauvegarde ou un rapport PDF depuis l'application. Ces fichiers sont créés sur votre demande et enregistrés à l'endroit que vous choisissez. Leur conservation et leur partage dépendent de vous : l'éditeur n'y a pas accès.</p>
 
 <h2>Google Play</h2>
-<p>Le téléchargement passe par Google Play. Google peut collecter ses propres statistiques sur l'installation et le fonctionnement de l'application (par exemple des rapports d'incident anonymisés), selon sa propre politique de confidentialité.</p>
+<p>Le téléchargement passe par Google Play. Une demande d'avis peut s'afficher par l'outil de Google Play. Google peut collecter ses propres statistiques sur l'installation et le fonctionnement de l'application (par exemple des rapports d'incident anonymisés), selon sa propre politique de confidentialité.</p>
 
 <h2>Supprimer vos données et votre compte</h2>
 <p>Vous pouvez supprimer vos journées dans l'application, effacer les données de l'application dans les réglages d'Android, ou désinstaller l'application : vos données locales sont alors supprimées de votre téléphone. Les fichiers de sauvegarde ou PDF que vous avez créés restent à supprimer vous-même.</p>
-<p>Si vous avez un compte, vous pouvez le supprimer à tout moment depuis les réglages de l'application (« Supprimer mon compte ») : votre compte et la copie en ligne de vos données sont alors effacés. Vous pouvez aussi en faire la demande par e-mail à l'adresse de contact ci-dessus, en indiquant l'adresse e-mail du compte.</p>
+<p>Si vous avez un compte, vous pouvez le supprimer à tout moment depuis les réglages de l'application (« Supprimer mon compte et mes données cloud ») : votre compte, la copie en ligne de vos données, vos invitations et la copie publiée de votre calendrier sont alors effacés. Le détail est sur la page <a href="supprimer-compte.html">Supprimer mon compte</a>. Vous pouvez aussi en faire la demande par e-mail à l'adresse de contact ci-dessus, en indiquant l'adresse e-mail du compte.</p>
 
 <h2>Vos droits</h2>
 <p>Sans compte, l'éditeur ne détient aucune de vos données. Avec un compte, vous disposez des droits d'accès, de rectification, d'effacement et de portabilité prévus par le RGPD : vous pouvez consulter et corriger vos données dans l'application, exporter une sauvegarde, ou supprimer votre compte. Pour toute demande, écrivez à l'adresse de contact ci-dessus. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
 
 <h2>Enfants</h2>
-<p>L'application n'est pas destinée aux enfants.</p>
+<p>L'application n'est pas destinée aux enfants. La création d'un compte est réservée aux personnes de 18 ans et plus.</p>
 
 <h2>Avertissement</h2>
 <p>TempsRepère est un outil d'aide au suivi de vos horaires. Il ne remplace ni votre employeur ni un avis juridique.</p>

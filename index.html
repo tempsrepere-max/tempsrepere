@@ -2,7 +2,7 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>TempsRepère</title>
-<meta name="description" content="TempsRepère : notez votre journée en 30 secondes, suivez vos pauses, vos repos et vos heures supplémentaires. Gratuit, sans compte.">
+<meta name="description" content="TempsRepère : notez votre journée en 30 secondes, suivez vos pauses, vos repos et vos heures supplémentaires. Gratuit, compte facultatif.">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
@@ -24,7 +24,7 @@ a{color:var(--accent)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.02em}
 .brand img{width:40px;height:40px;border-radius:11px}
 .brand em{font-style:normal;color:var(--accent)}
-nav{display:flex;gap:22px;font-weight:600;font-size:15.5px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15.5px}
 nav a{color:var(--fg);text-decoration:none}
 nav a:hover{color:var(--accent)}
 .hero{background:var(--hero-bg);color:var(--hero-fg);padding:56px 0 0;overflow:hidden}
@@ -82,13 +82,13 @@ footer p{margin:10px 0 0;max-width:46em}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="wrap top"><a class="brand" href="index.html"><img src="icone.png" alt="" width="40" height="40"><span>Temps<em>Repère</em></span></a>
-<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div>
+<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#calculateurs">Calculateurs</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div>
 <header class="hero"><div class="wrap"><div>
 <h1>Vos horaires.<br>Vos repos.<br><em>Vos repères.</em></h1>
 <p>TempsRepère est l'application gratuite pour noter votre journée en 30 secondes et suivre vos pauses, vos repos et vos heures supplémentaires.</p>
 <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=fr.tempsrepere.app">Disponible sur Google Play</a><span class="tag">Android · gratuit · compte facultatif · sans publicité</span></div>
 </div><div class="shot"><img src="saisie.jpg" alt="Écran de saisie de la journée : début, fin, pause et aperçu des heures travaillées" width="520" height="1067"></div></div></header>
-<div class="wrap"><div class="strip"><div><b>30 s</b><span>pour noter une journée</span></div><div><b>0</b><span>compte à créer</span></div><div><b>0</b><span>publicité</span></div></div>
+<div class="wrap"><div class="strip"><div><b>30 s</b><span>pour noter une journée</span></div><div><b>0</b><span>compte obligatoire</span></div><div><b>0</b><span>publicité</span></div></div>
 
 <section id="fonctions"><h2>Ce que fait TempsRepère</h2><p class="lead">L'application s'ouvre directement sur la saisie du jour. Le reste est à un toucher.</p>
 <div class="feat">
@@ -96,7 +96,7 @@ footer p{margin:10px 0 0;max-width:46em}
 <article><h3>Un bilan qui suit votre contrat</h3><p>Indiquez votre durée hebdomadaire (35 h, 39 h ou autre) : le bilan calcule vos heures supplémentaires semaine par semaine, avec le total, les pauses et les congés.</p></article>
 <article><h3>Vos repos sous les yeux</h3><p>Repos entre deux journées et repos de la semaine, avec des seuils que vous réglez vous-même dans votre profil.</p></article>
 <article><h3>Calendrier, analyse et PDF</h3><p>Un mois en couleurs, le détail de vos 7 jours, l'historique par mois et un rapport PDF à garder ou à partager.</p></article>
-<article><h3>Vos données restent chez vous</h3><p>Pas de compte, pas de serveur : tout est enregistré sur votre téléphone, avec une sauvegarde en fichier que vous gardez où vous voulez.</p></article>
+<article><h3>Vos données restent chez vous</h3><p>Sans compte, tout est enregistré sur votre téléphone, avec une sauvegarde en fichier que vous gardez où vous voulez. Le compte, facultatif et réservé aux 18 ans et plus, ajoute une sauvegarde en ligne et le partage de calendrier.</p></article>
 <article><h3>Clair ou sombre</h3><p>L'application suit le réglage de votre téléphone, ou vous choisissez Clair ou Sombre dans les réglages.</p></article>
 </div></section>
 
@@ -108,6 +108,15 @@ footer p{margin:10px 0 0;max-width:46em}
 <figure><img src="repos.jpg" alt="Analyse des repos entre deux journées" width="520" height="1067" loading="lazy"><figcaption>Vos repos</figcaption></figure>
 <figure><img src="sombre.jpg" alt="Saisie de la journée en mode sombre" width="520" height="1067" loading="lazy"><figcaption>Le mode sombre</figcaption></figure>
 </div><p class="note">Les écrans peuvent évoluer légèrement d'une version à l'autre.</p></section>
+
+<section id="calculateurs"><h2>Calculateurs gratuits</h2><p class="lead">Dans votre navigateur, sans inscription et sans envoi de données.</p>
+<div class="feat">
+<article><h3><a href="calculateur-repos-quotidien.html">Repos quotidien</a></h3><p>Ai-je eu mes 11 heures de repos entre deux journées ?</p></article>
+<article><h3><a href="calculateur-repos-hebdomadaire.html">Repos hebdomadaire</a></h3><p>Ai-je eu mes 35 heures de repos dans la semaine ?</p></article>
+<article><h3><a href="calculateur-duree-travail-journee.html">Durée d’une journée</a></h3><p>Combien d’heures ai-je travaillé, pauses déduites ?</p></article>
+<article><h3><a href="calculateur-heures-supplementaires.html">Heures supplémentaires</a></h3><p>Combien d’heures au-delà de mon contrat cette semaine ?</p></article>
+<article><h3><a href="calculateur-conges-restants.html">Congés restants</a></h3><p>Combien de jours de congés me reste-t-il ?</p></article>
+</div></section>
 
 <section id="questions"><h2>Questions fréquentes</h2>
 <div class="faq">

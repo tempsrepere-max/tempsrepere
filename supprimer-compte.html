@@ -24,7 +24,7 @@ a{color:var(--accent)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;font-family:var(--f-display);font-weight:800;font-size:23px;letter-spacing:-.02em}
 .brand img{width:40px;height:40px;border-radius:11px}
 .brand em{font-style:normal;color:var(--accent)}
-nav{display:flex;gap:22px;font-weight:600;font-size:15.5px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15.5px}
 nav a{color:var(--fg);text-decoration:none}
 nav a:hover{color:var(--accent)}
 .hero{background:var(--hero-bg);color:var(--hero-fg);padding:56px 0 0;overflow:hidden}
@@ -82,19 +82,22 @@ footer p{margin:10px 0 0;max-width:46em}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body><div class="wrap top"><a class="brand" href="index.html"><img src="icone.png" alt="" width="40" height="40"><span>Temps<em>Repère</em></span></a>
-<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div><div class="wrap"><main class="doc">
+<nav><a href="index.html#fonctions">Fonctions</a><a href="index.html#calculateurs">Calculateurs</a><a href="index.html#questions">Questions</a><a href="confidentialite.html">Confidentialité</a></nav></div><div class="wrap"><main class="doc">
 <h1>Supprimer mon compte TempsRepère</h1>
-<p class="meta">Application TempsRepère (<code>fr.tempsrepere.app</code>) · mise à jour le 6 novembre 2026</p>
-<p>Le compte TempsRepère est facultatif. Vous pouvez demander la suppression de votre compte et de toutes les données qui lui sont associées à tout moment.</p>
+<p class="meta">Application TempsRepère (<code>fr.tempsrepere.app</code>) · mise à jour le 1er décembre 2026</p>
+<p>Le compte TempsRepère est facultatif et réservé aux personnes de 18 ans et plus. La date de naissance demandée à la création du compte sert uniquement à cette vérification : elle n'est jamais enregistrée. Vous pouvez demander la suppression de votre compte et de toutes les données qui lui sont associées à tout moment.</p>
 
 <h2>Depuis l'application (le plus rapide)</h2>
-<ol><li>Ouvrez TempsRepère et allez dans l'onglet <b>Réglages</b>.</li><li>Dans la carte du compte, appuyez sur <b>Supprimer mon compte</b>.</li><li>Confirmez. Votre compte et la copie en ligne de vos données sont effacés.</li></ol>
+<ol><li>Ouvrez TempsRepère et allez dans l'onglet <b>Réglages</b>.</li><li>Ouvrez <b>Préférences</b>, puis la section <b>Compte et synchronisation</b>, et appuyez sur <b>Supprimer mon compte et mes données cloud</b>.</li><li>Saisissez votre mot de passe et confirmez. Votre compte et la copie en ligne de vos données sont effacés.</li></ol>
+
+<h2>Partage de calendrier</h2>
+<p>Si vous avez utilisé le partage de calendrier (facultatif), la suppression de votre compte efface aussi vos invitations, la liste des personnes ayant accès et la copie de votre calendrier publiée en ligne : les personnes invitées n'y ont plus accès immédiatement. Vous pouvez aussi, sans supprimer votre compte, retirer un accès ou suspendre le partage dans <b>Réglages</b> &gt; <b>Partage de calendrier</b>. Ce qui est partagé : selon le niveau choisi, la présence (travail, repos, type d'absence, demi-journées) ou aussi vos créneaux de travail, avec le nom d'affichage que vous avez choisi. L'adresse e-mail, les notes, les repas et le profil ne sont jamais partagés. Si vous avez autorisé une personne à modifier, elle peut seulement proposer des changements (type de journée, horaires) : vous les acceptez ou les refusez, et ces propositions sont supprimées une fois traitées ou avec votre compte.</p>
 
 <h2>Par e-mail</h2>
 <p>Si vous n'avez plus accès à l'application, écrivez à <a href="mailto:tempsrepere@gmail.com?subject=Suppression%20de%20mon%20compte%20TempsRepère">tempsrepere@gmail.com</a> en indiquant l'adresse e-mail utilisée pour créer le compte. Votre compte et vos données en ligne seront supprimés.</p>
 
 <h2>Ce qui est supprimé, ce qui est conservé</h2>
-<ul><li><b>Supprimé :</b> votre compte (adresse e-mail, identifiant) et la copie en ligne de vos données (horaires, pauses, repas, notes, congés, réglages du profil), y compris les copies de secours.</li><li><b>Conservé sur votre téléphone :</b> les données enregistrées localement dans l'application. Vous pouvez les effacer depuis l'application ou en désinstallant l'application.</li><li><b>Hors de notre contrôle :</b> les sauvegardes JSON et les PDF que vous avez créés vous-même.</li></ul>
+<ul><li><b>Supprimé :</b> votre compte (adresse e-mail, identifiant), l'indicateur « majorité confirmée » avec sa date de confirmation, et la copie en ligne de vos données (horaires, pauses, repas, notes, congés, réglages du profil), ainsi que vos invitations de partage, vos accès et la copie partagée de votre calendrier.</li><li><b>Conservé sur votre téléphone :</b> les données enregistrées localement dans l'application. Vous pouvez les effacer depuis l'application ou en désinstallant l'application.</li><li><b>Hors de notre contrôle :</b> les sauvegardes JSON et les PDF que vous avez créés vous-même.</li><li><b>Chez les personnes qui vous suivaient :</b> le nom d'affichage que vous aviez choisi peut rester dans leur liste jusqu'à ce qu'elles arrêtent de suivre le calendrier ; elles n'ont plus accès à son contenu.</li></ul>
 
 <p>Pour en savoir plus, consultez la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 </main></div><footer><div class="wrap"><div class="row"><div><b style="color:var(--fg)">TempsRepère</b> · Vos horaires. Vos repos. Vos repères.</div><div><a href="confidentialite.html">Politique de confidentialité</a></div></div>
